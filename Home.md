@@ -7,10 +7,10 @@ The visualization is composed of 4 modules:
   * Abacus (the legend/bar chart)
   * Oculus (the details display)
 
-Each module is represented by its own javascript file in the js/ directory (along with other supporting js files).
+Each module is represented by its own javascript file in the [js/dev](https://github.com/BrennanCenter/brennancenter.github.io/tree/master/js/dev) directory (along with other supporting js files).
 
 ## Public Release
-**Note: To deploy for public release, all the files are concatenated together and then "minified" **
+**Note: To deploy for public release, all the files are concatenated together and then _minified_**
 Minification is a process of reducing the file size so that the file downloaded by the end-user is much smaller than the files put together.
 
 The file deployed for public release is cats.min.js
@@ -29,22 +29,23 @@ Development requires a few tools:
 When you first clone the repository to do work on the javascript files, you'll need to make sure ruby and npm (comes with nodejs) are installed and run:
 
 `bundle install`
+
 `npm install`
 
 These commands will install all the libraries required to work with github-pages and the visualization itself.
 
 ### Files
-  * schematica.js
+  * [schematica.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/schematica.js)
     * This brings all the modules together and serves as the main entry point.
-  * corpus.js
+  * [corpus.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/corpus.js)
     * Reads & parses the dataset, and lays out the buttons and dropdowns
-  * atlas.js
+  * [atlas.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/atlas.js)
      * Renders & updates the map display (also
-  * abacus.js
+  * [abacus.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/abacus.js)
      * Renders & updates the barchart/legend display
-  * oculus.js
+  * [oculus.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/oculus.js)
      * Renders the detail paragraphs and tables
-  * tellus.js
+  * [tellus.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/tellus.js)
      * Custom tooltips implementation designed to work with SVG and HTML elements
-  * askus.js
+  * [askus.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/askus.js)
      * Renders the button/dropdown widgets (used by corpus)
