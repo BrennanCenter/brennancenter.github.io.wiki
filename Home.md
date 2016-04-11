@@ -1,0 +1,50 @@
+Welcome to the knowledge base for development of the Judicial Processes visualization for the Brennan Center for Justice.
+
+# Overview
+The visualization is composed of 4 modules:
+  * Corpus (the dropdown boxes)
+  * Atlas (the map)
+  * Abacus (the legend/bar chart)
+  * Oculus (the details display)
+
+Each module is represented by its own javascript file in the js/ directory (along with other supporting js files).
+
+## Public Release
+**Note: To deploy for public release, all the files are concatenated together and then "minified" **
+Minification is a process of reducing the file size so that the file downloaded by the end-user is much smaller than the files put together.
+
+The file deployed for public release is cats.min.js
+
+## Development
+
+Development requires a few tools:
+   * Jekyll
+     * To assemble the website
+   * npm
+     * To install the javascript libraries
+   * bootstrap
+     * To lay out the visualization's web page and make it mobile-friendly
+
+### Initial Checkout
+When you first clone the repository to do work on the javascript files, you'll need to make sure ruby and npm (comes with nodejs) are installed and run:
+
+`bundle install`
+`npm install`
+
+These commands will install all the libraries required to work with github-pages and the visualization itself.
+
+### Files
+  * schematica.js
+    * This brings all the modules together and serves as the main entry point.
+  * corpus.js
+    * Reads & parses the dataset, and lays out the buttons and dropdowns
+  * atlas.js
+     * Renders & updates the map display (also
+  * abacus.js
+     * Renders & updates the barchart/legend display
+  * oculus.js
+     * Renders the detail paragraphs and tables
+  * tellus.js
+     * Custom tooltips implementation designed to work with SVG and HTML elements
+  * askus.js
+     * Renders the button/dropdown widgets (used by corpus)
