@@ -57,6 +57,6 @@ Whenever you wish to test a change you'll need to run that command to see the ef
   * [askus.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/askus.js)
      * Renders the button/dropdown widgets (used by corpus)
 
-If you see a cat.js file, you can safely ignore it or delete it.  It is simply the result of concatenating all the individual development files.  You can also run:
+If you see a cat.js file, you can safely ignore it or delete it (git won't see it).  It is simply the result of concatenating all the individual development files.  You can also run:
 
 `npm run clean`
