@@ -33,11 +33,13 @@ When you first clone the repository to do work on the javascript files, you'll n
 `npm install`
 
 These commands will install all the libraries required to work with github-pages and the visualization itself.
-There are some custom npm commands (defined in [package.json](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/package.json)):
+There are custom npm commands (defined in [package.json](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/package.json#L19)):
 
-The most useful one generates a new cat.min.js file from the development files.
+The most useful one generates a new cat.min.js file from the [development files](https://github.com/BrennanCenter/brennancenter.github.io/wiki#files).
 
 `npm run minify`
+
+Whenever you wish to test a change you'll need to run that command to see the effects in your browser.  The new cats.min.js you generate must then be committed into the repository to make your changes public.
 
 ### Files
   * [schematica.js](https://github.com/BrennanCenter/brennancenter.github.io/blob/master/js/dev/schematica.js)
